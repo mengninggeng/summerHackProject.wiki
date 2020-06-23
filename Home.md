@@ -1,1 +1,1 @@
-Welcome to the summerHackProject wiki!
+Welcome to the FetchDesign wiki!
