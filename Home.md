@@ -1,1 +1,1 @@
-Welcome to the FetchDesign wiki!
+This Wiki summarizes the implementation progress and design decisions for this summer's Augmented Reality Room Design Project. Please navigate to the topic of interest in the sidebar.
